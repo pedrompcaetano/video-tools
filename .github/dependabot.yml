@@ -6,7 +6,7 @@ updates:
     schedule:
       interval: "weekly"
 
-  # Monitor Dockerfile base images (e.g., alpine:3.20)
+  # Monitor Dockerfile base images (e.g., alpine:3.25)
   - package-ecosystem: "docker"
     directory: "/"
     schedule:
